@@ -1,0 +1,11 @@
+因为是新框架，网络上资料有限，现记录过程。
+目前是conda，也是支持pipx
+
+#先建环境
+conda create -n fp310u  python=3.10
+# 安装依赖
+conda install -c conda-forge pyside6 vtk numpy
+pip install NodeGraphQt Qt.py
+
+# 运行应用
+python FluxhWeave_Workbench.py
